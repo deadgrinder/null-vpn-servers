@@ -24,14 +24,14 @@ servers = []
 
 for row in reader:
     try:
-        config = row.get("OpenVPN_ConfigData_Base64", "").strip()
+        config = (row.get("OpenVPN_ConfigData_Base64") or "").strip()
         if not config:
             continue
         decoded = base64.b64decode(config, validate=True)
         if b"client" not in decoded[:2048]:
             continue
-        ip = row.get("IP", "").strip()
-        country_code = row.get("CountryShort", "").strip()
+        ip = (row.get("IP") or "").strip()
+        country_code = (row.get("CountryShort") or "").strip()
         if not ip or not country_code:
             continue
         servers.append({
