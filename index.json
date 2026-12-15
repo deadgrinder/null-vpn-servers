@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "project": "NULL VPN",
+  "updatedAt": null,
+  "sources": {
+    "wireguard": "servers/wireguard.json",
+    "openvpn": "servers/openvpn.json"
+  }
+}
