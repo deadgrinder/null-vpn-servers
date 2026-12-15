@@ -1,0 +1,2 @@
+# null-vpn-servers
+| NULL |
